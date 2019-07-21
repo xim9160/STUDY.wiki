@@ -6,4 +6,4 @@
 
 
 # 参考链接:
-1. [打造高性能的图片组件](https://juejin.im/entry/59225fafa0bb9f005f5eaf36)
+1. [打造高性能的图片组件](https://juejin.im/entry/59225fafa0bb9f005f5eaf36) readList
