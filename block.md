@@ -41,12 +41,12 @@ strongSelf 是为了避免过早释放，
 ## 栈block拷贝到堆中
 ARC环境和系统API几乎为我们做了绝大多数copy工作：
 
-当block被赋值给强引用时
-当函数返回的是block时
-Cocoa框架中方法名含有usingBlock
-一些没有usingBlock的系统方法也可以比如上面的网络请求
-GCD所有的方法
-显示地对block执行copy方法
+1. 当block被赋值给强引用时
+2. 当函数返回的是block时
+3. Cocoa框架中方法名含有usingBlock
+4. 一些没有usingBlock的系统方法也可以比如上面的网络请求
+5. GCD所有的方法
+6. 显示地对block执行copy方法
 
 # 参考链接
 [谈Objective-C block的实现](http://blog.devtang.com/2013/07/28/a-look-inside-blocks/)
